@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Our Love Story 💖</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="phone">
+  <div class="bg-hearts"></div>
+
+  <header class="topbar">
+    <div class="badge">Our Love Story 💞</div>
+    <div class="names">
+      <span>إلى: <b id="toName">نجمه</b></span>
+      <span>من: <b id="fromName">ياسو</b></span>
+    </div>
+  </header>
+
+  <!-- شاشة الباسورد -->
+  <section class="card screen" id="screen-lock">
+    <h2 class="title">هنا الباس المميز 💖</h2>
+
+    <div class="heart-lock">
+      <div class="heart">
+        <div class="heart-inner">
+          <div class="lock-title">Enter Password</div>
+          <div class="lock-sub">💘 Our Love Story</div>
+        </div>
+      </div>
+    </div>
+
+    <input class="input" id="passwordInput" type="password" placeholder="password" />
+    <button class="btn" id="unlockBtn">💞 Unlock 💞</button>
+  </section>
+
+  <!-- شاشة البداية -->
+  <section class="card screen hidden" id="screen-start">
+    <h2 class="title">رسالة من القلب 💗</h2>
+
+    <div class="big-name">
+      <span>يـا</span>
+      <b id="recipientBig">نجمه</b>
+      <span>💞</span>
+    </div>
+
+    <p class="para">
+      يا أجمل حاجة حصلتلي في الدنيا ❤️  
+      من أول يوم شوفتك فيه وأنا قلبي اختارك.
+    </p>
+
+    <p class="para">
+      معاكِ كل لحظة ليها طعم تاني،  
+      وكل يوم بيعدي وأنا بحبك أكتر.
+    </p>
+
+    <button class="btn" data-go="screen-counter">✨ start ✨</button>
+    <div class="signature">— ياسو</div>
+  </section>
+
+  <!-- شاشة العداد -->
+  <section class="card screen hidden" id="screen-counter">
+    <h2 class="title">عدّاد حبنا 💖</h2>
+
+    <div class="song">
+      <div>
+        <div class="song-title">أغنيتنا</div>
+        <div class="song-sub">عايش معاك</div>
+      </div>
+      <button class="song-btn" id="toggleAudio" type="button">⏸ إيقاف</button>
+    </div>
+
+    <div class="counter-grid">
+      <div class="tile"><div class="num" id="days">0</div><div class="lbl">يوم</div></div>
+      <div class="tile"><div class="num" id="hours">0</div><div class="lbl">ساعة</div></div>
+      <div class="tile"><div class="num" id="minutes">0</div><div class="lbl">دقيقة</div></div>
+      <div class="tile"><div class="num" id="seconds">0</div><div class="lbl">ثانية</div></div>
+    </div>
+
+    <div class="date-line">💞 سوا من 10 / 6 / 2024 💞</div>
+
+    <div class="slider">
+      <button class="nav" id="prevImg">‹</button>
+      <div class="frame">
+        <img id="slideImg" />
+      </div>
+      <button class="nav" id="nextImg">›</button>
+    </div>
+
+    <div class="dots" id="dots"></div>
+
+    <button class="btn" data-go="screen-message">التالي 💌</button>
+    <div class="signature">— ياسو</div>
+  </section>
+
+  <!-- شاشة النهاية -->
+  <section class="card screen hidden" id="screen-message">
+    <h2 class="title">آخر كلام… ومش بيتنسي 💞</h2>
+
+    <div class="message-box">
+      <p class="msg">كل عيد حب وإنتِ حياتي</p>
+      <p class="msg">معاكِ الدنيا أحن وأجمل</p>
+      <p class="msg">بحبك حب مالوش آخر</p>
+      <p class="msg">ربنا يديمك في حياتي</p>
+    </div>
+
+    <div class="signature big">— ياسو 💗</div>
+    <button class="btn ghost" data-go="screen-start">رجوع</button>
+  </section>
+
+  <footer class="footer">
+    <span>Made with ❤️</span>
+    <span>ليـ نجمه من ياسو</span>
+  </footer>
+</div>
+
+<!-- 🎵 الأغنية الداخلية -->
+<audio id="bgAudio" src="song.mp3" preload="auto"></audio>
+
+<script src="app.js"></script>
+</body>
+</html>
